@@ -156,6 +156,7 @@ mode, IDA Pro settings, the x86-64 target.
 
 - [Architecture](docs/architecture.md): projects, layers and the main design ideas.
 - [The HDT interface](docs/hdt.md): lines, frames, commands, registers and memory as seen on K7 and K8.
+- [Wiring](docs/wiring.md): debug header pinout and signal levels of K7 and K8, FT232H pins.
 - [MCP server](src/OpenHdt.Mcp/README.md), [Python package](python/README.md),
   [GDB server](src/OpenHdt.Gdb/README.md): details of each front end.
 
