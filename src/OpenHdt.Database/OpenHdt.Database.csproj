@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.12" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- the register database of the repository; it reaches the output of every project that references this one -->
+    <None Include="..\..\database\registers.db" Link="registers.db" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

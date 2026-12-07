@@ -1,0 +1,12 @@
+# Line endings are normalised to LF in the repository and checked out as the platform default.
+* text=auto
+
+*.cs      text diff=csharp
+*.csproj  text
+*.props   text
+*.sln     text eol=crlf
+*.md      text
+*.json    text
+
+*.png     binary
+*.dll     binary

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="OpenHdt.Adapters.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OpenHdt.Jtag.Ftdi\OpenHdt.Jtag.Ftdi.csproj" />
+    <ProjectReference Include="..\OpenHdt.Hdt.Jtag\OpenHdt.Hdt.Jtag.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="10.0.14" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- one file for the whole repository; it reaches the output of every project that references this one -->
+    <None Include="..\..\openhdt.json" Link="openhdt.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

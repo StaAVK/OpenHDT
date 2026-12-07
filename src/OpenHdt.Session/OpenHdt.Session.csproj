@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- the register service and the widths of K7 are tested as units, below the session -->
+  <ItemGroup>
+    <InternalsVisibleTo Include="OpenHdt.Session.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OpenHdt.Hdt\OpenHdt.Hdt.csproj" />
+    <ProjectReference Include="..\OpenHdt.Hdt.Jtag\OpenHdt.Hdt.Jtag.csproj" />
+    <!-- the adapter of a lease and the IDCODE probe before the generation is known -->
+    <ProjectReference Include="..\OpenHdt.Jtag\OpenHdt.Jtag.csproj" />
+    <ProjectReference Include="..\OpenHdt.Database\OpenHdt.Database.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <!-- the model decodes frames with its own code: no reference to OpenHdt.Hdt on purpose -->
+  <ItemGroup>
+    <ProjectReference Include="..\OpenHdt.Jtag.Testing\OpenHdt.Jtag.Testing.csproj" />
+  </ItemGroup>
+
+</Project>

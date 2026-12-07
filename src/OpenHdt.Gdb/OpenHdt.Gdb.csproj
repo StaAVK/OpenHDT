@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>openhdt-gdb</AssemblyName>
+    <RootNamespace>OpenHdt.Gdb</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="OpenHdt.Gdb.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OpenHdt.Session\OpenHdt.Session.csproj" />
+    <ProjectReference Include="..\OpenHdt.Adapters\OpenHdt.Adapters.csproj" />
+    <ProjectReference Include="..\OpenHdt.Database\OpenHdt.Database.csproj" />
+  </ItemGroup>
+
+</Project>

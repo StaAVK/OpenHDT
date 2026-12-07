@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\OpenHdt.Hdt\OpenHdt.Hdt.csproj" />
+    <ProjectReference Include="..\OpenHdt.Jtag\OpenHdt.Jtag.csproj" />
+  </ItemGroup>
+
+</Project>

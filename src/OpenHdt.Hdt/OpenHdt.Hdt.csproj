@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\OpenHdt.Bits\OpenHdt.Bits.csproj" />
+  </ItemGroup>
+
+</Project>

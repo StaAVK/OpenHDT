@@ -1,0 +1,14 @@
+{
+  "Adapter": {
+    "Kind": "Ft232h",
+    "Device": { "Serial": null, "Description": null, "Index": null },
+    "TckHz": 10000000,
+    "Lines": {
+      "TRST#": { "Pin": "AdBus4", "ActiveLow": true },
+      "DBREQ#": { "Pin": "AdBus5", "ActiveLow": true },
+      "DBRDY": { "Pin": "AdBus6", "ActiveLow": false },
+      "SRST#": { "Pin": "AcBus0", "ActiveLow": false }
+    },
+    "OutputEnable": { "Pin": "AcBus1", "ActiveLow": false }
+  }
+}

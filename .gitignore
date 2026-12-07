@@ -1,0 +1,23 @@
+# database files: the register database of the repository is the only one tracked
+*.db
+!database/registers.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.mdb
+
+# build output and tools
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.log
+TestResults/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+
+# local agent settings
+.claude/
+.mcp.json

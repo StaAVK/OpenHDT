@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\OpenHdt.Jtag.SoftTap\OpenHdt.Jtag.SoftTap.csproj" />
+  </ItemGroup>
+
+</Project>

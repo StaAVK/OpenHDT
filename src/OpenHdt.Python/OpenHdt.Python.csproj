@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <!-- pythonnet starts the runtime from runtimeconfig.json and loads every assembly from this one folder -->
+    <GenerateRuntimeConfigurationFiles>true</GenerateRuntimeConfigurationFiles>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="OpenHdt.Python.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OpenHdt.Session\OpenHdt.Session.csproj" />
+    <ProjectReference Include="..\OpenHdt.Adapters\OpenHdt.Adapters.csproj" />
+    <ProjectReference Include="..\OpenHdt.Database\OpenHdt.Database.csproj" />
+  </ItemGroup>
+
+</Project>
